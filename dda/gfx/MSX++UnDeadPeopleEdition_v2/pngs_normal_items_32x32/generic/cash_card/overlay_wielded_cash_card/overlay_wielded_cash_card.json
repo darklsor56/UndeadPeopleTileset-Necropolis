@@ -1,7 +1,7 @@
 {
   "id": "overlay_wielded_cash_card",
   "fg": [
-    "cash_card"
+    "overlay_wielded_cash_card"
   ],
   "bg": [],
   "rotates": false
